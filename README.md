@@ -8,7 +8,13 @@
 
 **AiCAD OpenBIM Studio** is a browser-based OpenBIM platform for viewing IFC models, running automated **YAML-driven quality checks (BIM Doctor)**, tracking issues, and syncing **BCF viewpoint cameras**—built with **`@thatopen/components`**, **`Three.js`**, **`web-ifc`**, **`Next.js`**, and **`FastAPI`**.
 
-> **Demo GIF / Screenshot:** *Attach a 25-second capture loading `samples/ifc/sample.ifc`, running BIM Doctor checks, and clicking an issue to sync the 3D BCF camera viewpoint.*
+### Live Studio Demo — 3D IFC4 Viewer, BIM Doctor & BCF 3.0 Viewpoint Sync
+
+![AiCAD OpenBIM Studio Demo](docs/media/aicad-demo.gif)
+
+*15-second capture running Three.js + `web-ifc` in browser WebGL 2.0: 3D IFC4 orbit, `ModelTree` & `Inspector` property drill-down, automated 5-rule YAML **BIM Doctor** check, and **BCF 3.0 Viewpoint Camera Sync** (with X-Ray ghost mode highlighting MEP/structural clashes).*
+
+![AiCAD OpenBIM Studio Overview](docs/media/aicad-overview.png)
 
 ---
 
