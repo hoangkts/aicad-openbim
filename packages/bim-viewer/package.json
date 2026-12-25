@@ -1,0 +1,10 @@
+{
+  "name": "@aicad/bim-viewer",
+  "version": "1.0.0",
+  "main": "src/ViewerEngine.ts",
+  "dependencies": {
+    "@thatopen/components": "^1.4.0",
+    "@thatopen/components-front": "^1.4.0",
+    "three": "^0.160.0"
+  }
+}

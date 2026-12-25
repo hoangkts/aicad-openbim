@@ -1,0 +1,10 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('ViewDefinition [CoordinationView]'),'2;1');
+FILE_NAME('test_model.ifc','2026-05-22T05:50:00',('Architect'),('AiCAD'),'AiCAD OpenBIM Studio','AiCAD','');
+FILE_SCHEMA(('IFC4'));
+ENDSEC;
+DATA;
+#1= IFCPROJECT('1234567890123456789012',#2,'Test Project',$,$,$,$,$,#3);
+ENDSEC;
+END-ISO-10303-21;

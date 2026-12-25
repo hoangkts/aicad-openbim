@@ -1,0 +1,11 @@
+rule_id: IfcType
+name: Validate IfcType
+description: Ensures all major building elements have a valid IfcType defined.
+severity: high
+enabled: true
+target_entities:
+  - IfcBuildingElement
+conditions:
+  - type: HasProperty
+    property: ObjectType
+    operator: Exists

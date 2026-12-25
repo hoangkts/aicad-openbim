@@ -1,0 +1,22 @@
+{
+  "name": "aicad",
+  "version": "1.0.0",
+  "description": "AiCAD Web OpenBIM Studio",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "dependencies": {
+    "@thatopen/components": "^3.4.6",
+    "@thatopen/components-front": "^3.4.3",
+    "makerjs": "^0.19.2",
+    "three": "^0.184.0",
+    "web-ifc": "^0.0.77"
+  }
+}

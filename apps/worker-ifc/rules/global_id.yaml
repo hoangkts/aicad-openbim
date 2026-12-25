@@ -1,0 +1,12 @@
+rule_id: GlobalId
+name: Validate GlobalId
+description: Ensures every entity has a valid 22-character GlobalId.
+severity: critical
+enabled: true
+target_entities:
+  - IfcRoot
+conditions:
+  - type: StringLength
+    property: GlobalId
+    operator: Equals
+    value: 22

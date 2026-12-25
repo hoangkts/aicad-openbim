@@ -1,0 +1,13 @@
+rule_id: Pset
+name: Validate PropertySets
+description: Ensures essential elements have specific Property Sets attached.
+severity: medium
+enabled: true
+target_entities:
+  - IfcWall
+  - IfcSlab
+  - IfcDoor
+conditions:
+  - type: HasPropertySet
+    pset_name: Pset_WallCommon
+    operator: Exists

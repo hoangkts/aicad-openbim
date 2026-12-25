@@ -1,0 +1,10 @@
+rule_id: Duplicate
+name: Detect Duplicate Entities
+description: Finds entities that share identical geometry and location.
+severity: high
+enabled: true
+target_entities:
+  - IfcBuildingElement
+conditions:
+  - type: UniqueGeometry
+    operator: IsUnique

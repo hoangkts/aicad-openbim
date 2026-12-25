@@ -1,0 +1,13 @@
+rule_id: Clash
+name: Detect Hard Clashes
+description: Identifies structural and MEP elements that physically intersect.
+severity: critical
+enabled: true
+target_entities:
+  - IfcWall
+  - IfcSlab
+  - IfcPipeSegment
+  - IfcDuctSegment
+conditions:
+  - type: HardClash
+    operator: None

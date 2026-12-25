@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Build
+.next/
+dist/
+build/
+*.egg-info/
+
+# Research repos (cloned separately, not committed)
+research/
+
+# Docker volumes
+infra/postgres/data/
+infra/minio/data/
+infra/redis/data/
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+htmlcov/
+.pytest_cache/
+
+# Temporary
+tmp/
+temp/
